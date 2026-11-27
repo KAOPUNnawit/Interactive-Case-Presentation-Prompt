@@ -12,7 +12,7 @@ Medical student, Faculty of Medicine, Chulalongkorn University, Thailand
 
 **→ Get the prompt: [PROMPT.md](PROMPT.md)**
 
-**Example result:** [Case 4: Acute limb ischemia](https://punnawit9285.github.io/acute-limb-ischemia/) ([tutor view](https://punnawit9285.github.io/acute-limb-ischemia/tutor.html), [source](https://github.com/Punnawit9285/acute-limb-ischemia))
+**Example result:** [Case 4: Acute limb ischemia](https://kaopunnawit.github.io/acute-limb-ischemia/) ([tutor view](https://kaopunnawit.github.io/acute-limb-ischemia/tutor.html), [source](https://github.com/KAOPUNnawit/acute-limb-ischemia))
 
 ## What you need
 

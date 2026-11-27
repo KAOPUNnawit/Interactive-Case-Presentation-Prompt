@@ -32,7 +32,7 @@ You are building a graded, interactive case presentation for a medical student a
 
 The attached files mix **lecture handouts** (lecture slides, lab directions, lab slides) and **past exam papers**. The past papers are the "AC" MCQ recall files written by senior batches, such as `AC80`, `AC81`, `AC 75–79` and `tAChycardia 81`.
 
-The model result is https://punnawit9285.github.io/acute-limb-ischemia/ (tutor view: `tutor.html`). Its source is https://github.com/Punnawit9285/acute-limb-ischemia, pinned at commit `b8fe16b`. Match its structure, interaction, look and rigour. Change only the content.
+The model result is https://kaopunnawit.github.io/acute-limb-ischemia/ (tutor view: `tutor.html`). Its source is https://github.com/KAOPUNnawit/acute-limb-ischemia, pinned at commit `b8fe16b`. Match its structure, interaction, look and rigour. Change only the content.
 
 ## Stage 0: check what you can do
 
@@ -134,7 +134,7 @@ Process:
 Start from the reference engine. Copy it into a new folder, without its history or content:
 
 ```bash
-git clone https://github.com/Punnawit9285/acute-limb-ischemia.git <scratch>/ref
+git clone https://github.com/KAOPUNnawit/acute-limb-ischemia.git <scratch>/ref
 git -C <scratch>/ref checkout b8fe16b
 # copy into the new repo folder: app.js style.css index.html tutor.html live.js config.js
 #   package.json .gitignore .nojekyll tools/ vendor/
